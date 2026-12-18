@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Ready to publish at parallaxtech.ro/moonshine/privacy.html -->
+<title>Moonshine privacy · Parallax Technologies</title>
+<meta name="description" content="Privacy policy for Moonshine, the iPhone and iPad app that runs language models fast and fully offline on your device.">
+<link rel="canonical" href="https://parallaxtech.ro/moonshine/privacy.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/" aria-label="Parallax Technologies home">
+    <img src="/favicon.svg" alt="" width="28" height="28">
+    <span>Parallax Technologies</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="/#apps">Apps</a>
+    <a href="/#studio">Studio</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<article class="doc">
+  <p class="eyebrow">Last updated December 18, 2026</p>
+  <h1>Moonshine privacy</h1>
+  <p>Moonshine is an iPhone and iPad app made by Parallax Technologies SRL, Romania ("we"). It runs language models on your device. This policy says what the app does with your data and what leaves your device.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>We don't collect any data from the app. We run no server for it, and we never see your requests, replies, notes or files.</li>
+    <li>No account, no ads, no analytics, no tracking.</li>
+    <li>Web search, MCP servers and custom endpoints are off until you turn them on, and the app asks you the first time anything from a conversation would leave your device.</li>
+  </ul>
+
+  <h2>What stays on your device</h2>
+  <p>Your requests, the model's replies, conversations, saved Memory notes, Routines, documents and photos you attach, recordings you transcribe, and the action log all stay in the app's storage on your device. Models you download run on your device. Apple's built-in model, where available, also runs on your device. Deleting the app deletes all of it.</p>
+  <p>The Moonshine Share Extension and Home/Lock Screen widgets share a private on-device App Group container (<code>group.com.parallax.moonshine</code>) with the main app solely to hand off files or links you share into Moonshine (deleted immediately after import) and to display your Action Log count and latest action summary on your widgets. Nothing in this container leaves your device.</p>
+  <p>When you allow it, the app reads your calendar and reminders to answer questions about them, and adds events or reminders when you ask it to. Each change can be undone from the app and is listed in the action log. Photos and contacts are chosen through Apple's system pickers, so the app only sees the ones you pick. The camera, microphone and speech recognition are used only while you use them, and speech is transcribed on your device. You can change each permission in the Settings app.</p>
+  <p>When you allow it, the app reads where you are, once, at the moment the model looks it up for a request such as "where am I" or "what's near me". It does not follow your location and never reads it in the background. What it read stays in that conversation on your device, like the rest of the conversation, and goes when you delete it. If you chose an approximate location for the app, it gets only that. You can switch the location tool off in Settings › Tools.</p>
+  <p>API keys and access tokens you enter (for a search provider, an MCP server, a custom endpoint or Hugging Face) are stored in your device's Keychain and are only sent to the service they belong to.</p>
+
+  <h2>What uses the network</h2>
+  <p>Only these six things, and nothing in the background except user-initiated model downloads you start:</p>
+  <ul>
+    <li><strong>Model search and downloads.</strong> When you search for or download a model, the app contacts Hugging Face, where model files are hosted. Hugging Face receives your search words or the file name and your IP address, under <a href="https://huggingface.co/privacy">its privacy policy</a>. Models are downloaded as data (weights and settings); no code is downloaded.</li>
+    <li><strong>Finding your address.</strong> When the model looks up where you are, the app sends your coordinates to Apple's maps service to turn them into a street address, city and country. Apple receives the coordinates and your IP address, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We don't receive them. Without a connection, the app names the nearest city from a list stored in the app instead, and nothing is sent.</li>
+    <li><strong>Web pages the model reads.</strong> When a request needs a web page and the web reader tool is on, the app fetches that page, like a browser would. The website receives the page address and your IP address. Each read appears in the action log.</li>
+    <li><strong>Web search, if you turn it on.</strong> It is off until you pick a provider in Settings: Exa, Brave Search, Tavily or Perplexity. The first time a search would be sent, the app shows who receives it and what is sent, and asks you. After that, the search words the model writes from your conversation go to that provider, under your own key and the provider's privacy policy, along with your IP address. We don't receive them.</li>
+    <li><strong>MCP servers you add.</strong> An MCP server is a tool server, usually one you run yourself, that you add by its address in Settings. The first time a tool call would send data to it, the app asks you. When the model then uses one of its tools, the tool's arguments, which can include parts of your conversation, go to that server only. The server's owner decides what happens to them. We don't receive them.</li>
+    <li><strong>Custom OpenAI-compatible endpoints you add.</strong> Off by default. If you manually add your own local server (such as Ollama or LM Studio on your network) or remote endpoint in Settings and select it, your conversation messages are sent to that server under your own configuration and that server's privacy policy. We don't receive them.</li>
+  </ul>
+
+  <h2>Reporting a reply</h2>
+  <p>Every reply has a <em>Report this response</em> action. It opens an email draft in your Mail app, addressed to us, with the reply's text, the model's name and the app version. You can edit it, and nothing is sent unless you send it. We use reports only to look into the problem and to reply to you. We keep them as long as needed for that, and you can ask us to delete them at any time.</p>
+
+  <h2>Email</h2>
+  <p>If you write to us, we use your message and address only to reply. We don't share them, and you can ask us to delete them at any time.</p>
+
+  <h2>Crash reports</h2>
+  <p>The app contains no crash-reporting or analytics code of its own. If you choose to share analytics with app developers in your device settings, Apple may pass us anonymous crash reports under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+  <h2>Children</h2>
+  <p>Moonshine is rated 18+, because you can download any compatible model and we can't control what every model writes. It is not meant for children.</p>
+
+  <h2>Your rights</h2>
+  <p>Because we don't hold data from the app, there is nothing for us to export or delete from it; your data is on your device and under your control. For emails and reports you sent us, you can ask for access, correction or deletion at any time, and you can complain to the Romanian data protection authority (ANSPDCP).</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we'll update this page and the date at the top. If the app ever starts sending data anywhere new, it will ask you first.</p>
+
+  <h2>Contact</h2>
+  <p>Parallax Technologies SRL, Romania<br>parallax.tech.ro@gmail.com</p>
+</article>
+</main>
+<footer class="foot">
+  <p>© 2026 Parallax Technologies SRL · Romania</p>
+  <nav aria-label="Footer"><a href="/">Home</a><a href="/moonshine/support.html">Moonshine support</a><a href="/privacy.html">Privacy</a></nav>
+</footer>
+</body>
+</html>
