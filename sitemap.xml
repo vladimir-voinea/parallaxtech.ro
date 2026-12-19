@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://parallaxtech.ro/</loc></url>
+  <url><loc>https://parallaxtech.ro/breadboard/</loc></url>
+  <url><loc>https://parallaxtech.ro/hushwake/</loc></url>
+  <url><loc>https://parallaxtech.ro/snowball/</loc></url>
+  <url><loc>https://parallaxtech.ro/last-call/</loc></url>
   <url><loc>https://parallaxtech.ro/privacy.html</loc></url>
   <url><loc>https://parallaxtech.ro/moonshine/support.html</loc></url>
   <url><loc>https://parallaxtech.ro/moonshine/privacy.html</loc></url>

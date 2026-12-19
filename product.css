@@ -1,0 +1,37 @@
+.product { --tone: #743813; --glow: #ffa64d }
+.hushwake { --tone: #25265d; --glow: #919bff }
+.snowball { --tone: #294361; --glow: #97e4ff }
+.last-call { --tone: #4b2d26; --glow: #f3c793 }
+.product-name { display: flex; align-items: center; gap: .85rem; font: 700 1.4rem var(--display); letter-spacing: -.04em }
+.product .hero h1 { line-height: 1.02 }
+.product .hero h1 em { display: block }
+.product small { color: var(--muted); font-size: .9rem }
+.product .feature-visual { isolation: isolate; max-width: 29rem; justify-self: center; aspect-ratio: 1 / 1.09 }
+.product .feature-visual::before { content: ''; position: absolute; inset: 9% 0; border-radius: 50%; background: radial-gradient(circle at 30% 20%, var(--glow), var(--tone) 80%) }
+.product .feature-shot--front { left: 8%; top: 2%; transform: rotate(-5deg) }
+.product .feature-shot--back { right: 9%; top: 17%; transform: rotate(6deg) }
+.benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem; padding-block: 2.5rem; border-top: 1px solid var(--line) }
+.benefits h2 { font-size: 1.55rem; margin-block: .9rem .65rem }
+.benefits p:not(.eyebrow), .answers p { color: var(--muted); font-size: 1rem }
+.try, .answers { display: grid; grid-template-columns: 1fr 1.12fr; align-items: start; gap: clamp(1.5rem,5vw,5rem); padding-block: clamp(2rem,5vw,4rem) }
+.try { align-items: center; background: linear-gradient(120deg, #151713, var(--tone)); color: #fffaf0; padding-inline: clamp(1.25rem,4vw,3rem); border-radius: var(--radius-lg) }
+.try h2, .answers h2 { font-size: clamp(2rem, 1rem + 2.8vw, 3.25rem); margin-block: .5em }
+.try p { font-size: 1rem }
+.try .eyebrow { color: var(--glow) }
+.try a { display: block; padding-block: .65rem; border-bottom: 1px solid #fff4; text-decoration: none }
+.try a:hover, .try a:focus-visible { color: var(--glow) }
+.try :focus-visible { outline-color: white }
+.try output { display: block; margin-top: .6rem; color: var(--glow); font: 700 clamp(1.5rem, 1.2rem + 1vw, 2.25rem)/1.2 var(--display) }
+.try input { display: block; width: 100%; min-height: 44px; margin: 0; accent-color: var(--glow) }
+.try select { font: inherit; margin: .4rem 0; display: block; min-height: 44px; padding: .35rem .8rem; border-radius: .6rem; color: #151713; background: #fffaf0 }
+.answers details { border-bottom: 1px solid var(--line) }
+.answers summary { padding-block: 1.25rem; font-weight: 650; cursor: pointer }
+.answers summary::marker { color: var(--accent) }
+.answers details p { padding-bottom: 1.4rem }
+.more-products { display: flex; gap: .8rem 1.5rem; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding-block: 2rem }
+.more-products a { text-underline-offset: .25em }
+@media (max-width: 48em) {
+  .try, .answers { grid-template-columns: minmax(0, 1fr) }
+  .product .feature-visual { max-width: 22rem }
+  .product .hero-copy { gap: 1rem }
+}
