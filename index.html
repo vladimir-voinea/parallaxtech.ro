@@ -3,167 +3,396 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Parallax Technologies</title>
-<meta name="description" content="Parallax Technologies is an independent studio from Romania making games and apps for iPhone and iPad: Breadboard, Snowball, Hushwake, Last Call and Scribe.">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<title>Parallax Technologies — Games and apps with depth</title>
+<meta name="description" content="Parallax Technologies is an independent studio in Romania making Breadboard, Snowball, Hushwake and Last Call for iPhone, iPad and the web.">
 <link rel="canonical" href="https://parallaxtech.ro/">
+<meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Parallax Technologies">
-<meta property="og:description" content="Games and apps for iPhone and iPad, made in Romania.">
+<meta property="og:site_name" content="Parallax Technologies">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Parallax Technologies — Games with depth. Tools with care.">
+<meta property="og:description" content="Independent studio in Romania. Play Breadboard free in your browser, and meet Snowball, Hushwake and Last Call on the App Store.">
 <meta property="og:url" content="https://parallaxtech.ro/">
 <meta property="og:image" content="https://parallaxtech.ro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parallax Technologies — Games with depth. Tools with care. Screenshots of Breadboard, Snowball, Hushwake and Last Call.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0C1117" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="style.css">
+<meta name="twitter:title" content="Parallax Technologies — Games and apps with depth">
+<meta name="twitter:description" content="Independent studio in Romania. Play Breadboard free in your browser, and meet Snowball, Hushwake and Last Call on the App Store.">
+<meta name="twitter:image" content="https://parallaxtech.ro/assets/og.png">
+<meta name="twitter:image:alt" content="Parallax Technologies — Games with depth. Tools with care.">
+<meta name="theme-color" content="#F2EEE4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101410" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" href="/assets/shots/breadboard-1-480.webp" imagesrcset="/assets/shots/breadboard-1-480.webp 480w, /assets/shots/breadboard-1-800.webp 800w" imagesizes="(max-width: 54em) 43vw, 230px" fetchpriority="high">
+<link rel="stylesheet" href="/style.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://parallaxtech.ro/#organization",
+      "name": "Parallax Technologies",
+      "legalName": "Parallax Technologies SRL",
+      "url": "https://parallaxtech.ro/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://parallaxtech.ro/assets/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "contact@parallaxtech.ro",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RO"
+      },
+      "knowsAbout": ["iPhone apps", "iPad apps", "Games", "Circuit simulation", "On-device AI"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://parallaxtech.ro/#website",
+      "url": "https://parallaxtech.ro/",
+      "name": "Parallax Technologies",
+      "publisher": { "@id": "https://parallaxtech.ro/#organization" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://parallaxtech.ro/#webpage",
+      "url": "https://parallaxtech.ro/",
+      "name": "Parallax Technologies — Games and apps with depth",
+      "description": "Parallax Technologies is an independent studio in Romania making Breadboard, Snowball, Hushwake and Last Call for iPhone, iPad and the web.",
+      "isPartOf": { "@id": "https://parallaxtech.ro/#website" },
+      "about": { "@id": "https://parallaxtech.ro/#organization" },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://parallaxtech.ro/assets/og.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Games and apps by Parallax Technologies",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Breadboard: Circuit Puzzles",
+            "url": "https://apps.apple.com/app/id6793884070",
+            "installUrl": "https://apps.apple.com/app/id6793884070",
+            "sameAs": ["https://breadboard.parallaxtech.ro/"],
+            "image": "https://parallaxtech.ro/assets/icons/breadboard.jpg",
+            "operatingSystem": "iOS, iPadOS, Web browser",
+            "applicationCategory": "GameApplication",
+            "applicationSubCategory": "Educational puzzle game",
+            "description": "Build circuits on a real breadboard and watch them work, or burn. A true DC circuit solver powers 130 circuit puzzles, with no ads and offline play on iPhone and iPad.",
+            "publisher": { "@id": "https://parallaxtech.ro/#organization" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Snowball: Roll It, Grow It",
+            "url": "https://apps.apple.com/app/id6826913506",
+            "installUrl": "https://apps.apple.com/app/id6826913506",
+            "image": "https://parallaxtech.ro/assets/icons/snowball.jpg",
+            "operatingSystem": "iOS, iPadOS",
+            "applicationCategory": "GameApplication",
+            "applicationSubCategory": "Action game",
+            "description": "Roll a snowball through a handmade winter town, swallowing everything smaller than you to grow from mittens to houses.",
+            "publisher": { "@id": "https://parallaxtech.ro/#organization" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Hushwake: Headphone Alarm",
+            "url": "https://apps.apple.com/app/id6832265676",
+            "installUrl": "https://apps.apple.com/app/id6832265676",
+            "image": "https://parallaxtech.ro/assets/icons/hushwake.jpg",
+            "operatingSystem": "iOS, iPadOS",
+            "applicationCategory": "UtilitiesApplication",
+            "description": "A headphone alarm that plays only through your headphones or earbuds and goes silent if they disconnect, never switching to the speaker.",
+            "publisher": { "@id": "https://parallaxtech.ro/#organization" },
+            "offers": { "@type": "Offer", "price": "2.99", "priceCurrency": "USD" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Last Call: Caffeine Half-Life",
+            "url": "https://apps.apple.com/app/id6810022703",
+            "installUrl": "https://apps.apple.com/app/id6810022703",
+            "image": "https://parallaxtech.ro/assets/icons/lastcall.jpg",
+            "operatingSystem": "iOS",
+            "applicationCategory": "UtilitiesApplication",
+            "description": "A caffeine half-life calculator for iPhone: tap what you drank to see how much caffeine remains at bedtime and when to stop drinking.",
+            "publisher": { "@id": "https://parallaxtech.ro/#organization" },
+            "offers": { "@type": "Offer", "price": "0.99", "priceCurrency": "USD" }
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav">
   <a class="brand" href="/" aria-label="Parallax Technologies home">
-    <img src="favicon.svg" alt="" width="28" height="28">
-    <span>Parallax Technologies</span>
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="16" fill="#151713"/>
+      <rect x="11" y="11" width="28" height="28" rx="8" fill="#F25C2A"/>
+      <rect x="25" y="25" width="28" height="28" rx="8" fill="#F3EFE5"/>
+      <rect x="32" y="32" width="14" height="14" rx="4" fill="#151713"/>
+    </svg>
+    <span class="brand-word">Parallax <small>Technologies</small></span>
   </a>
   <nav aria-label="Main">
     <a href="#apps">Apps</a>
     <a href="#studio">Studio</a>
     <a href="#contact">Contact</a>
+    <a class="nav-play" href="https://breadboard.parallaxtech.ro/"><span class="long">Play Breadboard</span><span class="short">Play</span> <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
 
-<main>
+<main id="main">
 
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero-text">
-    <p class="eyebrow">Independent studio · Romania</p>
-    <h1 id="hero-title">Games and apps with depth.</h1>
-    <p class="lede">We design and build every app ourselves: puzzles that run on a real circuit simulator, a snowball that swallows a town, and quiet tools that do one job well.</p>
-    <div class="cta">
-      <a class="btn" href="#apps">See our apps</a>
-      <a class="link" href="#contact">Get in touch</a>
+  <div class="hero-copy">
+    <p class="hero-eyebrow">Independent software studio · Romania</p>
+    <h1 id="hero-title"><span class="hero-line">Games with <em>depth.</em></span> <span class="hero-line">Tools with <em>care.</em></span></h1>
+    <p class="hero-lede">Parallax Technologies is an independent studio in Romania. We design and build our own games and apps for iPhone, iPad and the web—from a circuit simulator that really burns LEDs to a snowball that swallows a town.</p>
+    <div class="hero-actions">
+      <a class="btn btn--primary" href="https://breadboard.parallaxtech.ro/">Play Breadboard in your browser <span aria-hidden="true">↗</span></a>
+      <a class="btn btn--ghost" href="#apps">Explore the apps <span aria-hidden="true">↓</span></a>
     </div>
+    <p class="hero-note"><span>Free to play</span><span>No install</span><span>No sign-up</span></p>
   </div>
-  <div class="hero-stage" aria-hidden="true">
-    <img class="layer l1" data-depth="0.9" src="assets/icons/snowball.jpg" alt="">
-    <img class="layer l2" data-depth="0.55" src="assets/icons/breadboard.jpg" alt="">
-    <img class="layer l3" data-depth="0.3" src="assets/icons/hushwake.jpg" alt="">
-    <img class="layer l4" data-depth="0.75" src="assets/icons/scribe-256.jpg" alt="">
-    <img class="layer l5" data-depth="0.15" src="assets/icons/lastcall-256.jpg" alt="">
+
+  <div class="hero-art" aria-label="Product screenshots from Parallax Technologies apps">
+    <span class="art-orbit" aria-hidden="true"></span>
+    <figure class="shot-wrap shot-wrap--snow">
+      <img class="shot" src="/assets/shots/snowball-1-480.webp" srcset="/assets/shots/snowball-1-480.webp 480w, /assets/shots/snowball-1-800.webp 800w" sizes="(max-width: 54em) 34vw, 180px" width="800" height="1738" alt="Snowball app screenshot: an 8.6 m snowball rolling through a snowy town.">
+    </figure>
+    <figure class="shot-wrap shot-wrap--hush">
+      <img class="shot" src="/assets/shots/hushwake-1-480.webp" srcset="/assets/shots/hushwake-1-480.webp 480w, /assets/shots/hushwake-1-800.webp 800w" sizes="(max-width: 54em) 34vw, 180px" width="800" height="1738" alt="Hushwake app screenshot: setting a headphone alarm for 6:40.">
+    </figure>
+    <figure class="shot-wrap shot-wrap--main">
+      <img class="shot" src="/assets/shots/breadboard-1-480.webp" srcset="/assets/shots/breadboard-1-480.webp 480w, /assets/shots/breadboard-1-800.webp 800w" sizes="(max-width: 54em) 43vw, 230px" width="800" height="1738" alt="Breadboard app screenshot: a glowing LED circuit on a virtual breadboard." fetchpriority="high">
+    </figure>
+    <a class="art-chip" href="https://breadboard.parallaxtech.ro/" aria-label="Play Breadboard: Circuit Puzzles free in your browser">
+      <img src="/assets/icons/breadboard-256.jpg" width="40" height="40" alt="">
+      <span><strong>Breadboard</strong><small>Circuit puzzles · Play free</small></span>
+      <span class="chip-arrow" aria-hidden="true">↗</span>
+    </a>
   </div>
 </section>
 
-<section id="apps" class="apps" aria-labelledby="apps-title">
-  <div class="section-head">
-    <p class="eyebrow">On the App Store</p>
-    <h2 id="apps-title">Our apps</h2>
+<div class="stats" aria-label="Parallax Technologies at a glance">
+  <div class="stat"><span class="stat-num">04</span><p>Live apps on the App Store</p></div>
+  <div class="stat"><span class="stat-num">01</span><p>Playable free in your browser</p></div>
+  <div class="stat"><span class="stat-num">00</span><p>Trackers or cookies on this site</p></div>
+</div>
+
+<section id="apps" class="showcase" aria-labelledby="apps-title">
+  <div class="showcase-head">
+    <div>
+      <p class="eyebrow">On the App Store &amp; in the browser</p>
+      <h2 id="apps-title">Four live apps. <em>One place to start.</em></h2>
+    </div>
+    <p class="lede">Breadboard is playable right now in your browser—free, with no install and no sign-up. The other three live on iPhone and iPad.</p>
   </div>
 
-  <div class="grid">
-    <article class="app">
-      <img src="assets/icons/breadboard-256.jpg" alt="Breadboard app icon" width="96" height="96" loading="lazy">
+  <article class="feature" aria-labelledby="breadboard-title">
+    <div class="feature-copy">
+      <p class="feature-kicker">Featured · Playable in your browser</p>
+      <h3 id="breadboard-title" class="feature-title"><span class="feature-name">Breadboard</span><em>Circuit Puzzles</em></h3>
+      <p class="feature-desc">Build circuits on a real breadboard and watch them work, or burn. <strong>Every LED, resistor and transistor runs on a true DC circuit solver.</strong> Skip the current-limiting resistor and the LED pays for it.</p>
+      <ul class="feature-facts" aria-label="Breadboard highlights">
+        <li>130 levels</li>
+        <li>True DC circuit solver</li>
+        <li>No ads · no subscription</li>
+      </ul>
+      <div class="feature-actions">
+        <a class="btn btn--light" href="https://breadboard.parallaxtech.ro/">Play free in your browser <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--outline-light" href="https://apps.apple.com/app/apple-store/id6793884070?pt=125834917&amp;ct=website&amp;mt=8" aria-label="Get Breadboard: Circuit Puzzles on the App Store">App Store <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="feature-links">
+        <a class="quiet-link quiet-link--light" href="https://vladimir-voinea.github.io/breadboard-support/">Support</a>
+        <a class="quiet-link quiet-link--light" href="https://vladimir-voinea.github.io/breadboard-support/privacy">Privacy</a>
+      </div>
+    </div>
+    <div class="feature-visual">
+      <span class="feature-glow" aria-hidden="true"></span>
+      <figure class="feature-shot feature-shot--back">
+        <img src="/assets/shots/breadboard-2-480.webp" srcset="/assets/shots/breadboard-2-480.webp 480w, /assets/shots/breadboard-2-800.webp 800w" sizes="(max-width: 54em) 38vw, 195px" width="800" height="1738" alt="Breadboard app screenshot: skipping the resistor burns out the LED." loading="lazy" decoding="async">
+      </figure>
+      <figure class="feature-shot feature-shot--front">
+        <img src="/assets/shots/breadboard-1-480.webp" srcset="/assets/shots/breadboard-1-480.webp 480w, /assets/shots/breadboard-1-800.webp 800w" sizes="(max-width: 54em) 43vw, 220px" width="800" height="1738" alt="Breadboard app screenshot: a lit LED on a virtual breadboard." loading="lazy" decoding="async">
+      </figure>
+      <img class="feature-icon" src="/assets/icons/breadboard-256.jpg" width="68" height="68" alt="" loading="lazy" decoding="async">
+    </div>
+  </article>
+
+  <div class="app-grid">
+    <article class="app-card app-card--snow" aria-labelledby="snowball-title">
+      <div class="app-visual">
+        <img class="app-shot app-shot--a" src="/assets/shots/snowball-2-480.webp" srcset="/assets/shots/snowball-2-480.webp 480w, /assets/shots/snowball-2-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1738" alt="Snowball app screenshot: a 6.2 m snowball on a snowy street beneath a Heat melts you title." loading="lazy" decoding="async">
+        <img class="app-shot app-shot--b" src="/assets/shots/snowball-1-480.webp" srcset="/assets/shots/snowball-1-480.webp 480w, /assets/shots/snowball-1-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1738" alt="Snowball app screenshot: rolling an 8.6 m snowball through a snowy town." loading="lazy" decoding="async">
+      </div>
       <div class="app-body">
-        <p class="kind">Game · iPhone and iPad</p>
-        <h3>Breadboard: Circuit Puzzles</h3>
-        <p>Puzzles on a genuine circuit simulator. Currents are computed and voltages divide; skip the resistor and the LED really burns out.</p>
-        <div class="links">
-          <a class="btn small" href="https://apps.apple.com/app/apple-store/id6793884070?pt=125834917&amp;ct=website&amp;mt=8">App Store</a>
-          <a href="https://breadboard.parallaxtech.ro/">Play free in your browser</a>
-          <a href="https://vladimir-voinea.github.io/breadboard-support/">Support</a>
-          <a href="https://vladimir-voinea.github.io/breadboard-support/privacy">Privacy</a>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/icons/snowball-256.jpg" width="52" height="52" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="app-kind">Game · iPhone &amp; iPad</p>
+            <h3 id="snowball-title">Snowball <em>Roll It, Grow It</em></h3>
+          </div>
+        </div>
+        <p class="app-desc">Roll a snowball through a handmade winter town and swallow everything smaller than you—mittens first, then cars, boats and houses. Size is your health, your key, and sometimes your problem.</p>
+        <div class="app-actions">
+          <a class="btn btn--card" href="https://apps.apple.com/app/apple-store/id6826913506?pt=125834917&amp;ct=website&amp;mt=8" aria-label="Get Snowball: Roll It, Grow It on the App Store">App Store <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link" href="https://vladimir-voinea.github.io/snowball-support/">Support</a>
+          <a class="quiet-link" href="https://vladimir-voinea.github.io/snowball-support/privacy">Privacy</a>
         </div>
       </div>
     </article>
 
-    <article class="app">
-      <img src="assets/icons/snowball-256.jpg" alt="Snowball app icon" width="96" height="96" loading="lazy">
+    <article class="app-card app-card--hush" aria-labelledby="hushwake-title">
+      <div class="app-visual">
+        <img class="app-shot app-shot--a" src="/assets/shots/hushwake-2-480.webp" srcset="/assets/shots/hushwake-2-480.webp 480w, /assets/shots/hushwake-2-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1738" alt="Hushwake app screenshot: a headphone alarm ringing at 9:41 with a Stop button." loading="lazy" decoding="async">
+        <img class="app-shot app-shot--b" src="/assets/shots/hushwake-1-480.webp" srcset="/assets/shots/hushwake-1-480.webp 480w, /assets/shots/hushwake-1-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1738" alt="Hushwake app screenshot: setting a headphone alarm for 6:40." loading="lazy" decoding="async">
+      </div>
       <div class="app-body">
-        <p class="kind">Game · iPhone and iPad</p>
-        <h3>Snowball: Roll It, Grow It</h3>
-        <p>Roll a snowball through a handmade winter town and swallow everything smaller than you: mittens first, then cars, boats and houses.</p>
-        <div class="links">
-          <a class="btn small" href="https://apps.apple.com/app/apple-store/id6826913506?pt=125834917&amp;ct=website&amp;mt=8">App Store</a>
-          <a href="https://vladimir-voinea.github.io/snowball-support/">Support</a>
-          <a href="https://vladimir-voinea.github.io/snowball-support/privacy">Privacy</a>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/icons/hushwake-256.jpg" width="52" height="52" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="app-kind">Utility · iPhone &amp; iPad</p>
+            <h3 id="hushwake-title">Hushwake <em>Headphone Alarm</em></h3>
+          </div>
+        </div>
+        <p class="app-desc">Wake up without waking anyone else. Hushwake plays your alarm only through your headphones or earbuds—and if they disconnect in the night, it goes silent and wakes you with vibration instead of switching to the speaker.</p>
+        <div class="app-actions">
+          <a class="btn btn--card" href="https://apps.apple.com/app/apple-store/id6832265676?pt=125834917&amp;ct=website&amp;mt=8" aria-label="Get Hushwake: Headphone Alarm on the App Store">App Store <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link" href="https://vladimir-voinea.github.io/hushwake-support/">Support</a>
+          <a class="quiet-link" href="https://vladimir-voinea.github.io/hushwake-support/privacy">Privacy</a>
         </div>
       </div>
     </article>
 
-    <article class="app">
-      <img src="assets/icons/hushwake-256.jpg" alt="Hushwake app icon" width="96" height="96" loading="lazy">
+    <article class="app-card app-card--last" aria-labelledby="lastcall-title">
+      <div class="app-visual">
+        <img class="app-shot app-shot--a" src="/assets/shots/lastcall-2-480.webp" srcset="/assets/shots/lastcall-2-480.webp 480w, /assets/shots/lastcall-2-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1731" alt="Last Call app screenshot: bedtime setup asking when you go to bed." loading="lazy" decoding="async">
+        <img class="app-shot app-shot--b" src="/assets/shots/lastcall-1-480.webp" srcset="/assets/shots/lastcall-1-480.webp 480w, /assets/shots/lastcall-1-800.webp 800w" sizes="(max-width: 44em) 44vw, (max-width: 66em) 24vw, 170px" width="800" height="1731" alt="Last Call app screenshot: a 38 mg caffeine-at-bedtime reading and decay curve." loading="lazy" decoding="async">
+      </div>
       <div class="app-body">
-        <p class="kind">Utility · iPhone</p>
-        <h3>Hushwake: Headphone Alarm</h3>
-        <p>An alarm that plays only in your headphones, so you wake up without waking anyone else. It never falls back to the speaker.</p>
-        <div class="links">
-          <a class="btn small" href="https://apps.apple.com/app/apple-store/id6832265676?pt=125834917&amp;ct=website&amp;mt=8">App Store</a>
-          <a href="https://vladimir-voinea.github.io/hushwake-support/">Support</a>
-          <a href="https://vladimir-voinea.github.io/hushwake-support/privacy">Privacy</a>
+        <div class="app-head">
+          <img class="app-icon" src="/assets/icons/lastcall-256.jpg" width="52" height="52" alt="" loading="lazy" decoding="async">
+          <div>
+            <p class="app-kind">Utility · iPhone</p>
+            <h3 id="lastcall-title">Last Call <em>Caffeine Half-Life</em></h3>
+          </div>
+        </div>
+        <p class="app-desc">How much caffeine will still be in you at bedtime? Tap what you drank and Last Call does the half-life math on your device—no quiz, no jargon, with a last-call cutoff for your bedtime.</p>
+        <div class="app-actions">
+          <a class="btn btn--card" href="https://apps.apple.com/app/apple-store/id6810022703?pt=125834917&amp;ct=website&amp;mt=8" aria-label="Get Last Call: Caffeine Half-Life on the App Store">App Store <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </article>
+  </div>
+</section>
 
-    <article class="app">
-      <img src="assets/icons/lastcall-256.jpg" alt="Last Call app icon" width="96" height="96" loading="lazy">
-      <div class="app-body">
-        <p class="kind">Utility · iPhone</p>
-        <h3>Last Call: Caffeine Half-Life</h3>
-        <p>One question, one number: how much caffeine will still be in you when you go to bed? Tap what you drank and see.</p>
-        <div class="links">
-          <a class="btn small" href="https://apps.apple.com/app/apple-store/id6810022703?pt=125834917&amp;ct=website&amp;mt=8">App Store</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="app">
-      <img src="assets/icons/scribe-256.jpg" alt="Scribe app icon" width="96" height="96" loading="lazy">
-      <div class="app-body">
-        <p class="kind">Productivity · iPhone</p>
-        <h3>Scribe by Aether</h3>
-        <p>Records, transcribes and summarises private meetings entirely on your iPhone: speaker labels, decisions and action items, with nothing sent to a server.</p>
-        <div class="links">
-          <a class="btn small" href="https://apps.apple.com/app/apple-store/id6756809088?pt=125834917&amp;ct=website&amp;mt=8">App Store</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="app next">
-      <div class="next-mark" aria-hidden="true"><span></span><span></span><span></span></div>
-      <div class="app-body">
-        <p class="kind">In development</p>
-        <h3>New games</h3>
-        <p>Two bigger games are in the works, for iPhone, iPad and PC. More soon.</p>
-      </div>
-    </article>
+<section class="lab" aria-labelledby="lab-title">
+  <div class="lab-copy">
+    <p class="eyebrow">On the bench</p>
+    <h2 id="lab-title">Moonshine <span class="lab-sub">Local AI, completely off the grid.</span></h2>
+    <p>Moonshine runs language models on your iPhone and iPad, fully offline—no account, no ads, no analytics. It's in the works; its support and privacy pages are already live.</p>
+    <div class="lab-actions">
+      <a class="btn btn--outline-light" href="/moonshine/support.html">Moonshine support</a>
+      <a class="quiet-link quiet-link--light" href="/moonshine/privacy.html">Privacy policy</a>
+    </div>
+  </div>
+  <div class="lab-art" aria-hidden="true">
+    <span class="orbit orbit--1"></span>
+    <span class="orbit orbit--2"></span>
+    <span class="orbit orbit--3"></span>
+    <span class="moon"></span>
+    <span class="lab-dot"></span>
   </div>
 </section>
 
 <section id="studio" class="studio" aria-labelledby="studio-title">
-  <div class="section-head">
-    <p class="eyebrow">The studio</p>
-    <h2 id="studio-title">Small team, engineered properly.</h2>
-  </div>
-  <div class="cols">
-    <p>Parallax Technologies is an independent software studio based in Romania. We come from engineering, and it shows in what we make: Breadboard runs a real electrical solver, Scribe keeps your recordings on your own device, Hushwake was built around one promise and keeps it.</p>
-    <ul class="facts">
-      <li><b>Private by default.</b> Our apps don't sell data or show ads.</li>
-      <li><b>Paid once.</b> No subscriptions for the basics, no tricks.</li>
-      <li><b>Made in-house.</b> Design, code and art, start to finish.</li>
-    </ul>
+  <div class="studio-grid">
+    <div class="studio-intro">
+      <p class="eyebrow">The studio</p>
+      <h2 id="studio-title">Small team. <em>Deep</em> craft.</h2>
+      <p class="studio-lede">Parallax Technologies is an independent software studio in Romania. We come from engineering and design, and we build our apps start to finish.</p>
+      <p class="studio-body">No layers between the idea and the code. We design, engineer and ship our own games and tools—then keep improving them after launch.</p>
+    </div>
+    <ol class="principles">
+      <li>
+        <span class="principle-num">01</span>
+        <div>
+          <h3>Simulate, don't fake it.</h3>
+          <p>Breadboard solves real currents and voltages, so skipping the current-limiting resistor really does burn out the LED.</p>
+        </div>
+      </li>
+      <li>
+        <span class="principle-num">02</span>
+        <div>
+          <h3>Private where it counts.</h3>
+          <p>No trackers on this site. Breadboard works offline with no ads or subscription; Moonshine is built around on-device models.</p>
+        </div>
+      </li>
+      <li>
+        <span class="principle-num">03</span>
+        <div>
+          <h3>Made in Romania.</h3>
+          <p>Parallax Technologies SRL is independent and publishes its own apps on the App Store.</p>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
 <section id="contact" class="contact" aria-labelledby="contact-title">
-  <div class="section-head">
-    <p class="eyebrow">Contact</p>
-    <h2 id="contact-title">Say hello.</h2>
-  </div>
-  <p class="contact-line">Press, partnerships, support or a question about an app: write to</p>
-  <div class="email">
-    <span id="email-address">contact@parallaxtech.ro</span>
-    <button type="button" id="copy-email">Copy</button>
+  <div class="contact-panel">
+    <div class="contact-copy">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Say <em>hello.</em></h2>
+      <p>Press, partnerships, support or a question about an app—write to us. We read every message.</p>
+    </div>
+    <div class="contact-card">
+      <p class="contact-label">Email the studio</p>
+      <a id="email-address" href="mailto:contact@parallaxtech.ro">contact@parallaxtech.ro</a>
+      <div class="contact-actions">
+        <a class="btn btn--light" href="mailto:contact@parallaxtech.ro">Open email app <span aria-hidden="true">↗</span></a>
+        <button class="copy-btn" type="button" id="copy-email">Copy address</button>
+        <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <p class="contact-note">Moonshine support: <a href="mailto:parallax.tech.ro@gmail.com">parallax.tech.ro@gmail.com</a></p>
+    </div>
   </div>
 </section>
 
@@ -172,12 +401,14 @@
 <footer class="foot">
   <p>© 2026 Parallax Technologies SRL · Romania</p>
   <nav aria-label="Footer">
-    <a href="privacy.html">Privacy</a>
     <a href="#apps">Apps</a>
+    <a href="https://breadboard.parallaxtech.ro/">Play Breadboard</a>
+    <a href="#studio">Studio</a>
     <a href="#contact">Contact</a>
+    <a href="/privacy.html">Privacy</a>
   </nav>
 </footer>
 
-<script src="site.js" defer></script>
+<script src="/site.js?v=2" defer></script>
 </body>
 </html>

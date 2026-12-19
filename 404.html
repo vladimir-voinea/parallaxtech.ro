@@ -2,19 +2,62 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not found · Parallax Technologies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="text-scale" content="scale">
+<title>Page not found · Parallax Technologies</title>
+<meta name="description" content="This page isn't here. Head back to Parallax Technologies or play Breadboard free in your browser.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#F2EEE4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101410" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
-<body>
-<main>
-<article class="doc">
-  <p class="eyebrow">404</p>
-  <h1>This page isn't here.</h1>
-  <p><a href="/">Back to Parallax Technologies</a></p>
-</article>
+<body class="page-404">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="/" aria-label="Parallax Technologies home">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <rect width="64" height="64" rx="16" fill="#151713"/>
+      <rect x="11" y="11" width="28" height="28" rx="8" fill="#F25C2A"/>
+      <rect x="25" y="25" width="28" height="28" rx="8" fill="#F3EFE5"/>
+      <rect x="32" y="32" width="14" height="14" rx="4" fill="#151713"/>
+    </svg>
+    <span class="brand-word">Parallax <small>Technologies</small></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="/#apps">Apps</a>
+    <a href="/#studio">Studio</a>
+    <a href="/#contact">Contact</a>
+    <a class="nav-play" href="https://breadboard.parallaxtech.ro/"><span class="long">Play Breadboard</span><span class="short">Play</span> <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="notfound" aria-labelledby="notfound-title">
+    <p class="notfound-code" aria-hidden="true">404</p>
+    <h1 id="notfound-title">This page is off the board.</h1>
+    <p>The link may be old, or the page has moved. The studio is still here—and Breadboard is still plugged in.</p>
+    <div class="notfound-actions">
+      <a class="btn btn--primary" href="/">Back to the studio</a>
+      <a class="btn btn--ghost" href="https://breadboard.parallaxtech.ro/">Play Breadboard <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="quiet-link" href="/#apps">See all apps</a>
+  </section>
 </main>
+
+<footer class="foot">
+  <p>© 2026 Parallax Technologies SRL · Romania</p>
+  <nav aria-label="Footer">
+    <a href="/#apps">Apps</a>
+    <a href="https://breadboard.parallaxtech.ro/">Play Breadboard</a>
+    <a href="/#studio">Studio</a>
+    <a href="/#contact">Contact</a>
+    <a href="/privacy.html">Privacy</a>
+  </nav>
+</footer>
 </body>
 </html>
